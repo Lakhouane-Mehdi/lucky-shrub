@@ -144,6 +144,7 @@ main {
 }
 
 main > section + section { margin-top: 4rem; }
+main >section { scroll-margin-top: 6rem; }
 
 .reveal {
     opacity: 0;
@@ -540,6 +541,7 @@ textarea:focus-visible {
     .banner h1 { font-size: 1.8rem; }
 
     .nav { position: static; }
+    main > section {scroll-margin-top: 2.5rem; }
     .nav-toggle { display: block; }
     .nav-inner { flex-direction: column; gap: 0; padding-bottom: 0.75rem; }
 
