@@ -9,13 +9,18 @@ export default function ThemeToggle() {
 
   useEffect(() => {
     document.documentElement.dataset.theme = dark ? "dark" : "light";
-    localStorage.setItem("theme", dark ? "dark" : "light");
   }, [dark]);
+
+  function toggleTheme() {
+    const next = !dark;
+    setDark(next);
+    localStorage.setItem("theme", next ? "dark" : "light");
+  }
 
   return (
     <button
       className="theme-toggle"
-      onClick={() => setDark(!dark)}
+      onClick={toggleTheme}
       aria-pressed={dark}
       title={dark ? "Switch to light mode" : "Switch to dark mode"}
     >
