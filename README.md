@@ -35,7 +35,7 @@ The nursery details and client testimonials:
 
 ## Running it locally
 
-Requires Node 18 or newer.
+Requires Node 20.19+ or 22.12+.
 
 ```bash
 npm install
