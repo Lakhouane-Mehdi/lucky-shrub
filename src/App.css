@@ -362,7 +362,7 @@ textarea:focus-visible {
 
 .nursery-text p { color: var(--muted); }
 
-.address { font-style: normal; font-weight: bold; color: var(--text); }
+.nursery-text .address { font-style: normal; font-weight: bold; color: var(--text); }
 
 .hours {
     width: 100%;
