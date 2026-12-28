@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Secrets: never commit these (.env.example is safe, it has no real values)
+.env
+.env.*
+!.env.example
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
