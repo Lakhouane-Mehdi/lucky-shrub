@@ -1,0 +1,31 @@
+@media (max-width: 800px) {
+    .nursery { grid-template-columns: 1fr; padding: 1.5rem; }
+    .nursery-image { height: 240px; }
+}
+
+@media (max-width: 600px) {
+    .banner { padding: 2.5rem 1.25rem; }
+    .banner h1 { font-size: 1.8rem; }
+
+    .nav { position: static; }
+    main > section { scroll-margin-top: 2.5rem; }
+    .nav-toggle { display: block; }
+    .nav-inner { flex-direction: column; gap: 0; padding-bottom: 0.75rem; }
+
+    .nav-list { display: none; flex-direction: column; align-items: center; width: 100%; }
+    .nav-list.is-open { display: flex; }
+
+    .contact { padding: 1.5rem 1.25rem; }
+
+    .footer-col,
+    .footer-col:last-child {
+        flex-basis: 100%;
+        max-width: 100%;
+        text-align: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .reveal { opacity: 1; transform: none; }
+}

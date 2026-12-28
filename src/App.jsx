@@ -9,7 +9,7 @@ import Faq from "./components/Faq";
 import ContactForm from "./components/ContactForm";
 import Footer from "./components/Footer";
 import { useScrollReveal } from "./hooks/useScrollReveal";
-import "./App.css";
+import "./styles/index.css";
 
 export default function App() {
   useScrollReveal();

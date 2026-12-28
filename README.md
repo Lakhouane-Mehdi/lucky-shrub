@@ -59,7 +59,7 @@ Then open http://localhost:5173/
 src/
 ├── main.jsx              Entry point
 ├── App.jsx               Page composition
-├── App.css               All styles, themed with CSS custom properties
+├── styles/               Plain CSS, themed with custom properties in colors.css
 ├── components/           One component per section of the page
 ├── data/                 Page content and business details
 ├── hooks/
