@@ -59,7 +59,7 @@ src/
 ├── App.jsx               Page composition
 ├── App.css               All styles, themed with CSS custom properties
 ├── components/           One component per section of the page
-├── data/                 Page content as plain arrays
+├── data/                 Page content and business details
 ├── hooks/
 │   └── useScrollReveal.js  IntersectionObserver reveal-on-scroll
 └── lib/

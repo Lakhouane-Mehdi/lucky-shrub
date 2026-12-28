@@ -1,10 +1,5 @@
 import nursery from "../assets/images/nursery.jpg";
-
-const hours = [
-  { day: "Monday – Friday", time: "8:00 – 17:30" },
-  { day: "Saturday", time: "8:00 – 16:00" },
-  { day: "Sunday", time: "10:00 – 14:00" },
-];
+import { business } from "../data/business";
 
 export default function Nursery() {
   return (
@@ -17,15 +12,15 @@ export default function Nursery() {
           who raised them, and take something home the same day.
         </p>
         <p className="address">
-          1204 East Grant Road
+          {business.street}
           <br />
-          Tucson, AZ 85719
+          {business.city}
         </p>
 
         <table className="hours">
           <caption>Opening hours</caption>
           <tbody>
-            {hours.map((row) => (
+            {business.hours.map((row) => (
               <tr key={row.day}>
                 <th scope="row">{row.day}</th>
                 <td>{row.time}</td>
