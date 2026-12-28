@@ -60,7 +60,9 @@ src/
 ├── main.jsx              Entry point
 ├── App.jsx               Page composition
 ├── styles/               Plain CSS, themed with custom properties in colors.css
-├── components/           One component per section of the page
+├── components/
+│   ├── layout/           Header, navigation, theme toggle and footer
+│   └── sections/         One component per section of the page
 ├── data/                 Page content and business details
 ├── hooks/
 │   └── useScrollReveal.js  IntersectionObserver reveal-on-scroll

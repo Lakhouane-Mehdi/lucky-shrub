@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import html from "../../index.html?raw";
+import html from "../../../index.html?raw";
 import ThemeToggle from "./ThemeToggle";
 
 const root = document.documentElement;

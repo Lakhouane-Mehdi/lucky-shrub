@@ -1,5 +1,5 @@
-import nursery from "../assets/images/nursery.jpg";
-import { business } from "../data/business";
+import nursery from "../../assets/images/nursery.jpg";
+import { business } from "../../data/business";
 
 export default function Nursery() {
   return (

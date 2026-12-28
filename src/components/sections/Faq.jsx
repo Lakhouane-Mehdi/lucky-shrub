@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { faqs } from "../data/faqs";
+import { faqs } from "../../data/faqs";
 
 export default function Faq() {
   const [openId, setOpenId] = useState(null);

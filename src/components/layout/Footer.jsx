@@ -1,5 +1,5 @@
-import logo from "../assets/logos/logo-light.png";
-import { business } from "../data/business";
+import logo from "../../assets/logos/logo-light.png";
+import { business } from "../../data/business";
 
 export default function Footer() {
   return (

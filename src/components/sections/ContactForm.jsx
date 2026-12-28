@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { validateContact } from "../lib/validateContact";
+import { validateContact } from "../../lib/validateContact";
 
 export default function ContactForm() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });

@@ -1,13 +1,13 @@
-import Header from "./components/Header";
-import Nav from "./components/Nav";
-import Banner from "./components/Banner";
-import Services from "./components/Services";
-import Pricing from "./components/Pricing";
-import Nursery from "./components/Nursery";
-import Testimonials from "./components/Testimonials";
-import Faq from "./components/Faq";
-import ContactForm from "./components/ContactForm";
-import Footer from "./components/Footer";
+import Header from "./components/layout/Header";
+import Nav from "./components/layout/Nav";
+import Banner from "./components/sections/Banner";
+import Services from "./components/sections/Services";
+import Pricing from "./components/sections/Pricing";
+import Nursery from "./components/sections/Nursery";
+import Testimonials from "./components/sections/Testimonials";
+import Faq from "./components/sections/Faq";
+import ContactForm from "./components/sections/ContactForm";
+import Footer from "./components/layout/Footer";
 import { useScrollReveal } from "./hooks/useScrollReveal";
 import "./styles/index.css";
 
