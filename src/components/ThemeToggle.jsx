@@ -1,17 +1,10 @@
 import { useEffect, useState } from "react";
-function readSavedTheme() {
-  try {
-    return localStorage.getItem("theme");
-  } catch {
-    return null;
-  }
-}
+
 export default function ThemeToggle() {
-  const [dark, setDark] = useState(() => {
-    const saved = readSavedTheme();
-    if (saved) return saved === "dark";
-    return window.matchMedia("(prefers-color-scheme: dark)").matches;
-  });
+  // The script in index.html has already picked the theme by the time this runs.
+  const [dark, setDark] = useState(
+    () => document.documentElement.dataset.theme === "dark"
+  );
 
   useEffect(() => {
     document.documentElement.dataset.theme = dark ? "dark" : "light";

@@ -7,6 +7,21 @@
     <meta name="author" content="Lucky Shrub" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>Lucky Shrub | Garden Design in Tucson, Arizona</title>
+    <script>
+      // Set the theme before the first paint, so dark mode never flashes light.
+      (function () {
+        let saved = null;
+        try {
+          saved = localStorage.getItem("theme");
+        } catch {
+          // Storage is blocked: fall back to the system setting.
+        }
+        const dark = saved
+          ? saved === "dark"
+          : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
