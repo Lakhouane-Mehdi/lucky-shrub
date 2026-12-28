@@ -60,8 +60,10 @@ src/
 ├── App.css               All styles, themed with CSS custom properties
 ├── components/           One component per section of the page
 ├── data/                 Page content as plain arrays
-└── hooks/
-    └── useScrollReveal.js  IntersectionObserver reveal-on-scroll
+├── hooks/
+│   └── useScrollReveal.js  IntersectionObserver reveal-on-scroll
+└── lib/
+    └── validateContact.js  Contact form rules, separate from the UI
 ```
 
 Content lives in `src/data` rather than in the markup, so adding a service, a

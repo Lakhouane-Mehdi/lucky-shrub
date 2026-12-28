@@ -1,5 +1,5 @@
 import { useState } from "react";
-const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+import { validateContact } from "../lib/validateContact";
 
 export default function ContactForm() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
@@ -11,20 +11,10 @@ export default function ContactForm() {
     setForm({ ...form, [name]: value });
   }
 
-  function validate() {
-    const found = {};
-    if (!form.name.trim()) found.name = "Please tell us your name.";
-    if (!emailPattern.test(form.email.trim()))
-      found.email = "Please enter a valid email.";
-    if (form.message.trim().length < 10)
-      found.message = "Please give us a little more detail (10+ characters).";
-    return found;
-  }
-
   function handleSubmit(event) {
     event.preventDefault();
 
-    const found = validate();
+    const found = validateContact(form);
     const isValid = Object.keys(found).length === 0;
 
     setErrors(found);
