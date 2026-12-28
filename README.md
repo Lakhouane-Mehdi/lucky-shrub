@@ -35,7 +35,8 @@ The nursery details and client testimonials:
 
 ## Running it locally
 
-Requires Node 20.19+ or 22.12+.
+Requires Node 20.19+ or 22.12+. Running the tests needs a newer Node: 22.22.2+,
+24.15+ or 26+.
 
 ```bash
 npm install
@@ -50,6 +51,7 @@ Then open http://localhost:5173/
 | `npm run build` | Build for production into `dist/` |
 | `npm run preview` | Serve the production build locally |
 | `npm run lint` | Lint the source with Oxlint |
+| `npm test` | Run the tests with Vitest |
 
 ## Project structure
 
@@ -62,13 +64,17 @@ src/
 ├── data/                 Page content and business details
 ├── hooks/
 │   └── useScrollReveal.js  IntersectionObserver reveal-on-scroll
-└── lib/
-    └── validateContact.js  Contact form rules, separate from the UI
+├── lib/
+│   └── validateContact.js  Contact form rules, separate from the UI
+└── test/
+    └── setup.js            Shared test setup
 ```
 
 Content lives in `src/data` rather than in the markup, so adding a service, a
 price tier or an FAQ entry means adding an object to an array — the components
 render whatever they are given.
+
+Tests sit next to the file they cover, as `*.test.js` or `*.test.jsx`.
 
 ## Features
 
