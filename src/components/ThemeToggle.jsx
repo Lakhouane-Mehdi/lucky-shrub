@@ -31,7 +31,6 @@ export default function ThemeToggle() {
     <button
       className="theme-toggle"
       onClick={toggleTheme}
-      aria-pressed={dark}
       title={dark ? "Switch to light mode" : "Switch to dark mode"}
     >
       <span aria-hidden="true">{dark ? "☀" : "☾"}</span>

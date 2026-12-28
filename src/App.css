@@ -5,10 +5,13 @@
     --muted: #5c6b68;
     --brand: #1f6960;
     --brand-mid: #2a8a80;
+    --nav-bg: #1f7268;
+    --focus: #1f6960;
     --brand-pale: #e8f4f2;
     --accent: #f2b544;
     --accent-hover: #ffcc63;
     --border: #e6e3db;
+    --field-border: #7f8c89;
     --footer-bg: #23302e;
     --footer-text: #d9e2e0;
     --danger: #c0392b;
@@ -24,8 +27,10 @@
     --brand-mid: #2a8a80;
     --brand-pale: #1c2b28;
     --accent: #f2b544;
+    --focus: #f2b544;
     --accent-hover: #ffcc63;
     --border: #2c3d39;
+    --field-border: #6b807b;
     --footer-bg: #0f1917;
     --footer-text: #c3d2cf;
     --danger: #ff8a7a;
@@ -73,7 +78,7 @@ body {
     position: sticky;
     top: 0;
     z-index: 10;
-    background-color: var(--brand-mid);
+    background-color: var(--nav-bg);
 }
 
 .nav-inner {
@@ -91,7 +96,7 @@ body {
     width: 100%;
     padding: 0.9rem 1rem;
     border: 0;
-    background-color: var(--brand-mid);
+    background-color: var(--nav-bg);
     color: white;
     font: inherit;
     font-weight: bold;
@@ -228,10 +233,14 @@ h2 {
 .faq-question:focus-visible,
 input:focus-visible,
 textarea:focus-visible {
-    outline: 3px solid var(--accent);
+    outline: 3px solid var(--focus);
     outline-offset: 2px;
 }
 
+.faq-question:focus-visible { outline-offset: -3px; }
+
+.nav,
+.banner { --focus: var(--accent); }
 .card-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -489,7 +498,7 @@ textarea:focus-visible {
 .field input,
 .field textarea {
     padding: 0.6rem 0.75rem;
-    border: 1px solid var(--border);
+    border: 1px solid var(--field-border);
     border-radius: 6px;
     background-color: var(--bg);
     font: inherit;
